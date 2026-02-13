@@ -1,0 +1,102 @@
+# Environment variables and secrets
+.env
+*.env
+.env.*
+Secrets/
+*_token.env
+github_token.env
+
+# Data files (contains customer information)
+data/
+examples/data/
+*.json
+*.csv
+*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Temporary scripts (not test suite files)
+/fix_*.py
+/run_*.py
+
+# Keep structure but ignore data
+!data/.gitkeep
+!data/analyses/.gitkeep
+!data/customers/.gitkeep
+!data/benchmarks/.gitkeep
+!examples/data/.gitkeep
+
+# Customer-specific files (not part of core repo)
+Prospects/
+analyze_*.py
+model_*.py
+*_analysis.py
+*_optimization.py
+*_scenarios.py
+
+# Local config files with credentials
+claude_desktop_config.json
+.env.repository
+
+# Archive directory (contains deprecated/customer-specific files)
+archive/
+
+# Generated reports (customer-specific data)
+FinalReports/
+reports/
+WorkerCustomers/
+
+# Demo and session files
+DEMO_SCRIPT.md
+SESSION_CONTEXT.md
+
+# GCS credentials
+*.json
+!package.json
+.env

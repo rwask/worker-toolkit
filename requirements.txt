@@ -1,0 +1,27 @@
+# Core dependencies for Airbyte Data Worker Assistant
+requests>=2.31.0
+numpy>=1.24.0
+pandas>=2.0.0  # Data analysis for reports
+python-dotenv>=1.0.0  # Auto-load .env file
+python-dateutil>=2.8.0  # Date parsing for report timestamps
+
+# Report generation
+weasyprint>=60.0  # HTML to PDF conversion (legacy CSV-based reports)
+reportlab>=4.0.0  # PDF generation for Metabase-based reports
+
+# Interactive menu system
+inquirer>=3.4.0
+
+# Repository system (centralized storage)
+python-slugify>=8.0.0  # Entity slug generation
+
+# Optional: S3/MinIO support for cloud sync
+# Uncomment to enable cloud storage features
+# boto3>=1.26.0
+
+# Optional: GCS support for cloud sync
+# Uncomment to enable Google Cloud Storage features
+# google-cloud-storage>=2.10.0
+
+# Optional: PyAirbyte (used via Claude Code MCP, not required as Python package)
+# airbyte>=0.20.0
